@@ -1,0 +1,134 @@
+{
+  "train_samples": 2160,
+  "test_samples": 540,
+  "classes": [
+    "Asiri_Isinma",
+    "Baglanti_Kopmasi",
+    "Guc_Dususu",
+    "Normal"
+  ],
+  "rf_report": {
+    "Asiri_Isinma": {
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.8461538461538461,
+      "support": 22.0
+    },
+    "Baglanti_Kopmasi": {
+      "precision": 0.8157894736842105,
+      "recall": 0.9393939393939394,
+      "f1-score": 0.8732394366197183,
+      "support": 33.0
+    },
+    "Guc_Dususu": {
+      "precision": 0.6857142857142857,
+      "recall": 0.8,
+      "f1-score": 0.7384615384615385,
+      "support": 30.0
+    },
+    "Normal": {
+      "precision": 0.9862700228832952,
+      "recall": 0.9472527472527472,
+      "f1-score": 0.9663677130044843,
+      "support": 455.0
+    },
+    "accuracy": 0.9407407407407408,
+    "macro avg": {
+      "precision": 0.8052767789037811,
+      "recall": 0.9216616716616717,
+      "f1-score": 0.8560556335598968,
+      "support": 540.0
+    },
+    "weighted avg": {
+      "precision": 0.9488493980522967,
+      "recall": 0.9407407407407408,
+      "f1-score": 0.94311748443467,
+      "support": 540.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      22,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      31,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      24,
+      4
+    ],
+    [
+      6,
+      7,
+      11,
+      431
+    ]
+  ],
+  "feature_importance": [
+    {
+      "ozellik": "session_interruption_rate",
+      "onem": 0.35415752622699026
+    },
+    {
+      "ozellik": "connector_temp_c",
+      "onem": 0.279056149145822
+    },
+    {
+      "ozellik": "grid_voltage_fluctuation_pct",
+      "onem": 0.27226498414555533
+    },
+    {
+      "ozellik": "operating_hours",
+      "onem": 0.046027696569663545
+    },
+    {
+      "ozellik": "daily_usage_count",
+      "onem": 0.024935366258936817
+    },
+    {
+      "ozellik": "location_zone_Sehir-Merkezi",
+      "onem": 0.00571496074745707
+    },
+    {
+      "ozellik": "charger_type_DC-60kW",
+      "onem": 0.005287420026982364
+    },
+    {
+      "ozellik": "location_zone_Otoyol-DC",
+      "onem": 0.0029542325744013513
+    },
+    {
+      "ozellik": "charger_type_AC-22kW",
+      "onem": 0.002710942119854095
+    },
+    {
+      "ozellik": "charger_type_DC-180kW",
+      "onem": 0.0022704876050866417
+    },
+    {
+      "ozellik": "location_zone_Otopark-AC",
+      "onem": 0.0017031058233729168
+    },
+    {
+      "ozellik": "location_zone_AVM-Hizli",
+      "onem": 0.0015439510470471793
+    },
+    {
+      "ozellik": "charger_type_DC-120kW",
+      "onem": 0.001373177708830468
+    }
+  ],
+  "isolation_forest": {
+    "precision": 0.8276,
+    "recall": 0.8471,
+    "f1_score": 0.8372
+  }
+}
