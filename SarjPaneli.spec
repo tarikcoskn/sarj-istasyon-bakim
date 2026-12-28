@@ -4,9 +4,9 @@ from PyInstaller.utils.hooks import collect_submodules
 from PyInstaller.utils.hooks import copy_metadata
 
 datas = []
-hiddenimports = ['sklearn.metrics']
+hiddenimports = ['streamlit.runtime.scriptrunner.magic_funcs', 'sklearn.metrics']
 datas += collect_data_files('streamlit')
-datas += collect_data_files('plotly')
+datas += collect_data_files('plotly',include_py_files=True) + collect_data_files('_plotly_utils',include_py_files=True)
 datas += copy_metadata('streamlit')
 hiddenimports += collect_submodules('sklearn.ensemble')
 
