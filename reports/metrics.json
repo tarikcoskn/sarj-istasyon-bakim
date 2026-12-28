@@ -1,134 +1,152 @@
 {
-  "train_samples": 2160,
-  "test_samples": 540,
-  "classes": [
-    "Asiri_Isinma",
-    "Baglanti_Kopmasi",
-    "Guc_Dususu",
-    "Normal"
-  ],
-  "rf_report": {
-    "Asiri_Isinma": {
-      "precision": 0.7333333333333333,
-      "recall": 1.0,
-      "f1-score": 0.8461538461538461,
-      "support": 22.0
+  "cutoff": "2026-11-24",
+  "train": 2160,
+  "test": 540,
+  "early_train": 1714,
+  "early_test": 384,
+  "current": {
+    "report": {
+      "Normal": {
+        "precision": 0.9866369710467706,
+        "recall": 0.9736263736263736,
+        "f1-score": 0.9800884955752213,
+        "support": 455.0
+      },
+      "Asiri_Isinma": {
+        "precision": 0.7916666666666666,
+        "recall": 0.8636363636363636,
+        "f1-score": 0.8260869565217391,
+        "support": 22.0
+      },
+      "Baglanti_Kopmasi": {
+        "precision": 0.8108108108108109,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.8571428571428571,
+        "support": 33.0
+      },
+      "Guc_Dususu": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.8972786121310621,
+        "recall": 0.9365884115884116,
+        "f1-score": 0.9158295773099544,
+        "support": 540.0
+      },
+      "weighted avg": {
+        "precision": 0.9686911949068594,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.967407208918367,
+        "support": 540.0
+      }
     },
-    "Baglanti_Kopmasi": {
-      "precision": 0.8157894736842105,
-      "recall": 0.9393939393939394,
-      "f1-score": 0.8732394366197183,
-      "support": 33.0
-    },
-    "Guc_Dususu": {
-      "precision": 0.6857142857142857,
-      "recall": 0.8,
-      "f1-score": 0.7384615384615385,
-      "support": 30.0
-    },
-    "Normal": {
-      "precision": 0.9862700228832952,
-      "recall": 0.9472527472527472,
-      "f1-score": 0.9663677130044843,
-      "support": 455.0
-    },
-    "accuracy": 0.9407407407407408,
-    "macro avg": {
-      "precision": 0.8052767789037811,
-      "recall": 0.9216616716616717,
-      "f1-score": 0.8560556335598968,
-      "support": 540.0
-    },
-    "weighted avg": {
-      "precision": 0.9488493980522967,
-      "recall": 0.9407407407407408,
-      "f1-score": 0.94311748443467,
-      "support": 540.0
-    }
-  },
-  "confusion_matrix": [
-    [
-      22,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      31,
-      0,
-      2
-    ],
-    [
-      2,
-      0,
-      24,
-      4
-    ],
-    [
-      6,
-      7,
-      11,
-      431
+    "matrix": [
+      [
+        443,
+        5,
+        7,
+        0
+      ],
+      [
+        3,
+        19,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        30
+      ]
     ]
-  ],
-  "feature_importance": [
-    {
-      "ozellik": "session_interruption_rate",
-      "onem": 0.35415752622699026
+  },
+  "early": {
+    "report": {
+      "0": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9292604501607717,
+        "f1-score": 0.9116719242902208,
+        "support": 311.0
+      },
+      "1": {
+        "precision": 0.639344262295082,
+        "recall": 0.5342465753424658,
+        "f1-score": 0.582089552238806,
+        "support": 73.0
+      },
+      "accuracy": 0.8541666666666666,
+      "macro avg": {
+        "precision": 0.7670405522001726,
+        "recall": 0.7317535127516188,
+        "f1-score": 0.7468807382645134,
+        "support": 384.0
+      },
+      "weighted avg": {
+        "precision": 0.8461856485475985,
+        "recall": 0.8541666666666666,
+        "f1-score": 0.8490169421033632,
+        "support": 384.0
+      }
     },
-    {
-      "ozellik": "connector_temp_c",
-      "onem": 0.279056149145822
+    "matrix": [
+      [
+        289,
+        22
+      ],
+      [
+        34,
+        39
+      ]
+    ]
+  },
+  "anomaly": {
+    "report": {
+      "0": {
+        "precision": 0.9881516587677726,
+        "recall": 0.9164835164835164,
+        "f1-score": 0.95096921322691,
+        "support": 455.0
+      },
+      "1": {
+        "precision": 0.6779661016949152,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.7881773399014779,
+        "support": 85.0
+      },
+      "accuracy": 0.9203703703703704,
+      "macro avg": {
+        "precision": 0.8330588802313439,
+        "recall": 0.9288299935358759,
+        "f1-score": 0.8695732765641939,
+        "support": 540.0
+      },
+      "weighted avg": {
+        "precision": 0.9393261544137117,
+        "recall": 0.9203703703703704,
+        "f1-score": 0.9253445664997587,
+        "support": 540.0
+      }
     },
-    {
-      "ozellik": "grid_voltage_fluctuation_pct",
-      "onem": 0.27226498414555533
-    },
-    {
-      "ozellik": "operating_hours",
-      "onem": 0.046027696569663545
-    },
-    {
-      "ozellik": "daily_usage_count",
-      "onem": 0.024935366258936817
-    },
-    {
-      "ozellik": "location_zone_Sehir-Merkezi",
-      "onem": 0.00571496074745707
-    },
-    {
-      "ozellik": "charger_type_DC-60kW",
-      "onem": 0.005287420026982364
-    },
-    {
-      "ozellik": "location_zone_Otoyol-DC",
-      "onem": 0.0029542325744013513
-    },
-    {
-      "ozellik": "charger_type_AC-22kW",
-      "onem": 0.002710942119854095
-    },
-    {
-      "ozellik": "charger_type_DC-180kW",
-      "onem": 0.0022704876050866417
-    },
-    {
-      "ozellik": "location_zone_Otopark-AC",
-      "onem": 0.0017031058233729168
-    },
-    {
-      "ozellik": "location_zone_AVM-Hizli",
-      "onem": 0.0015439510470471793
-    },
-    {
-      "ozellik": "charger_type_DC-120kW",
-      "onem": 0.001373177708830468
-    }
-  ],
-  "isolation_forest": {
-    "precision": 0.8276,
-    "recall": 0.8471,
-    "f1_score": 0.8372
+    "matrix": [
+      [
+        417,
+        38
+      ],
+      [
+        5,
+        80
+      ]
+    ]
   }
 }
